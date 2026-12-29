@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "mobioos-mixer": {
+      "type": "stdio",
+      "command": "c:\\Users\\LENOVO\\.mobioos\\bin\\mobioos-mixer.exe",
+      "args": [
+        "agent-mcp",
+        "--repo-root",
+        "c:\\Users\\LENOVO\\Desktop\\ki"
+      ],
+      "tools": [
+        "*"
+      ]
+    }
+  }
+}
